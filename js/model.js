@@ -57,7 +57,7 @@ export function categoryOf(def) {
 
 export function emptyDoc(title = 'Nowy schemat') {
   return {
-    meta: { title, version: 1, created: new Date().toISOString(), modified: new Date().toISOString() },
+    meta: { title, version: 1, app: 'sylogram', uid: uid('sylogram'), created: new Date().toISOString(), modified: new Date().toISOString() },
     definitions: {},
     instances: [],
     connections: []
@@ -377,6 +377,8 @@ export function normalizeDoc(raw) {
     doc.meta = {
       title: String(raw.meta.title || doc.meta.title),
       version: num(raw.meta.version, 1),
+      app: raw.meta.app || doc.meta.app,
+      uid: raw.meta.uid || doc.meta.uid,
       created: raw.meta.created || doc.meta.created,
       modified: raw.meta.modified || doc.meta.modified
     };

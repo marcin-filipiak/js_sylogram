@@ -2,8 +2,8 @@
 import { emptyDoc, docBounds, docForSerialization } from './model.js';
 import { deepClone, clamp, num } from './utils.js';
 
-const DOC_KEY = 'schemator.doc.v1';
-const SETTINGS_KEY = 'schemator.settings.v1';
+const DOC_KEY = 'sylogram.doc.v1';
+const SETTINGS_KEY = 'sylogram.settings.v1';
 
 function readStorage(key) {
   try { return localStorage.getItem(key); } catch { return null; }

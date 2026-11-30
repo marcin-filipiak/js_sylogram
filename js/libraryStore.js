@@ -4,7 +4,7 @@ import { normalizeDefinition } from './model.js';
 import { store } from './store.js';
 import { slugify } from './utils.js';
 
-const LIB_KEY = 'schemator.library.v1';
+const LIB_KEY = 'sylogram.library.v1';
 
 let custom = load();
 

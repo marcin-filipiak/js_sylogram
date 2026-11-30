@@ -329,8 +329,8 @@ requestAnimationFrame(() => {
 setTimeout(() => store.fitView(), 250);
 
 window.addEventListener('beforeunload', () => {
-  try { localStorage.setItem('schemator.doc.v1', JSON.stringify(docForSerialization(store.doc))); } catch { /* ignore */ }
+  try { localStorage.setItem('sylogram.doc.v1', JSON.stringify(docForSerialization(store.doc))); } catch { /* ignore */ }
 });
 
 /* Globalny dostęp do podglądu w konsoli (pomocniczo) */
-window.schemator = { store, actions, ui, canvasApi, renderAll, hardReload };
+window.sylogram = { store, actions, ui, canvasApi, renderAll, hardReload };

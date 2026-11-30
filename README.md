@@ -2,7 +2,7 @@
 
 Lekki edytor schematów działający w przeglądarce — napisany w czystym JavaScripcie (ES modules), bez frameworków i bez etapu budowania. Pozwala rysować własne symbole, definiować porty, łączyć elementy i zapisywać całą pracę do pliku JSON, który po ponownym wczytaniu pozostaje w pełni edytowalny.
 
-**Autor:** Marcin Filipiak · **Repozytorium:** <https://github.com/marcin-filipiak/js_schemator>
+**Autor:** Marcin Filipiak · **Repozytorium:** <https://github.com/marcin-filipiak/js_sylogram>
 
 ![Schemat pneumatyczny w Schematorze](docs/screenshot.jpg)
 
@@ -180,9 +180,9 @@ W `localStorage` przeglądarki przechowywane są:
 
 | Klucz | Zawartość |
 | --- | --- |
-| `schemator.doc.v1` | ostatnio edytowany schemat (autozapis) |
-| `schemator.library.v1` | własne elementy („Moje elementy”) |
-| `schemator.settings.v1` | motyw, siatka, przyciąganie, widoczność portów |
+| `sylogram.doc.v1` | ostatnio edytowany schemat (autozapis) |
+| `sylogram.library.v1` | własne elementy („Moje elementy”) |
+| `sylogram.settings.v1` | motyw, siatka, przyciąganie, widoczność portów |
 
 Wyczyszczenie tych kluczy w narzędziach deweloperskich przywraca stan początkowy. Aby zachować schemat na stałe, użyj **Zapisz JSON**.
 
