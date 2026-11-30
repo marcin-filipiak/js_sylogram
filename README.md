@@ -4,7 +4,7 @@ Lekki edytor schematów działający w przeglądarce — napisany w czystym Java
 
 **Autor:** Marcin Filipiak · **Repozytorium:** <https://github.com/marcin-filipiak/js_sylogram>
 
-![Schemat pneumatyczny w Sylogramie](docs/screenshot.jpg)
+
 
 ## Uruchomienie
 
