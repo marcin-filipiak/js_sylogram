@@ -188,5 +188,5 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.listen(port, () => {
-  console.log(`Schemator działa na http://localhost:${port} (cache wyłączony, moduły wersjonowane)`);
+  console.log(`Sylogram działa na http://localhost:${port} (cache wyłączony, moduły wersjonowane)`);
 });

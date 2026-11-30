@@ -271,7 +271,7 @@ function renderAll(reason) {
   updateGrid(gridLayer, store.camera, store.settings);
   if (reason === 'saved') updateSaveStatus();
   if (reason === 'saving') setSaveStatus('Zapisywanie…', 'saving');
-  document.title = `Schemator — ${store.doc.meta.title || 'schemat'}`;
+  document.title = `Sylogram — ${store.doc.meta.title || 'schemat'}`;
 }
 
 let themeCache = null;

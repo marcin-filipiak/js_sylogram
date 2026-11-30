@@ -1,10 +1,10 @@
-# Schemator
+# Sylogram
 
 Lekki edytor schematów działający w przeglądarce — napisany w czystym JavaScripcie (ES modules), bez frameworków i bez etapu budowania. Pozwala rysować własne symbole, definiować porty, łączyć elementy i zapisywać całą pracę do pliku JSON, który po ponownym wczytaniu pozostaje w pełni edytowalny.
 
 **Autor:** Marcin Filipiak · **Repozytorium:** <https://github.com/marcin-filipiak/js_sylogram>
 
-![Schemat pneumatyczny w Schematorze](docs/screenshot.jpg)
+![Schemat pneumatyczny w Sylogramie](docs/screenshot.jpg)
 
 ## Uruchomienie
 
